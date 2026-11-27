@@ -27,11 +27,7 @@ I'm a third-year B.Tech Computer Science undergraduate, building toward a **Data
 - 💼 Preparing for Data Science / ML / AI internship opportunities
 - 🚀 Turning practical projects into production-oriented applications
 
-### 🎓 Academics
 
-- 🎓 **CGPA:** 7.22 (B.Tech, Computer Science)
-- 📘 **12th Boards:** 86.6%
-- 📗 **10th Boards:** 84.6%
 
 ### 🛠️ Technical Skills
 
