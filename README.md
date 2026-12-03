@@ -43,6 +43,7 @@ I'm a third-year B.Tech Computer Science undergraduate, building toward a **Data
 
 **Generative AI / Agentic AI**
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6B5CE7?style=flat-square&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-00A67E?style=flat-square&logoColor=white)
 
