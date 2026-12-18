@@ -1,14 +1,37 @@
-<h1 align="center">Hey, I'm Atharva Pandey 👋</h1>
+<!-- ===== HEADER BANNER ===== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=230&section=header&text=Atharva%20Pandey&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=60" width="100%" alt="header banner"/>
+</div>
+
+<!-- ===== TYPING TAGLINE ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=750&lines=CS+Undergrad+%7C+Data+Science+%2F+ML+%2F+AI;Building+ML+%2F+DL+%2F+DS+%2F+RAG+%26+Agentic+AI+Systems;Open+to+DS%2FML%2FAI+Internships" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&lines=CS+Undergrad+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships" alt="Typing SVG"/>
 </p>
 
+<!-- ===== CONTACT BADGES ===== -->
 <p align="center">
-  <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-Internships-00D4FF?style=for-the-badge&logo=target&logoColor=black"/>
+  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=1E90FF&style=for-the-badge"/>
 </p>
 
----
+<!-- ===== TECH STACK ===== -->
+<h3 align="center">🛠️ Tech Stack</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,pandas,numpy,mysql,sqlite,git,github,vscode&theme=dark" alt="tech stack"/>
+</p>
+
+<!-- ===== GITHUB STATS ===== -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AtharvaPandey-coder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AtharvaPandey-coder&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+</p>
+
+<!-- ===== FOOTER WAVE ===== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=100&section=footer" width="100%" alt="footer"/>
+</div>
 
 ### 🙋 About Me
 
