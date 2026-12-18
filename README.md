@@ -69,7 +69,7 @@ I'm a third-year B.Tech Computer Science undergraduate focused on building a car
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-6B5CE7?style=flat-square&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-00A67E?style=flat-square&logoColor=white)
-
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 **Data & Viz**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
