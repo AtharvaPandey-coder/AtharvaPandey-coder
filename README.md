@@ -91,18 +91,18 @@ I'm a third-year B.Tech Computer Science undergraduate focused on building a car
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,30&height=2" width="60%"/>
 </p>
+
 <!-- ===== AI & LLM PLATFORMS ===== -->
 <h2 align="center">🤖 AI & LLM Platforms</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=flat-square&logo=perplexity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Grok-000000?style=flat-square&logo=x&logoColor=white"/>
-</p>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/openai/74AA9C" width="48" height="48"/><br/><sub><b>ChatGPT</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48"/><br/><sub><b>Claude</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48"/><br/><sub><b>Gemini</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/perplexity/1FB8CD" width="48" height="48"/><br/><sub><b>Perplexity</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/x/8B949E" width="48" height="48"/><br/><sub><b>Grok</b></sub></td>
+</tr></table>
 
----
 
 <!-- ===== WHAT I BUILD ===== -->
 <h2 align="center">🧩 What I Build</h2>
