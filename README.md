@@ -96,7 +96,7 @@ I'm a third-year B.Tech Computer Science undergraduate focused on building a car
 <h2 align="center">🤖 AI & LLM Platforms</h2>
 
 <table align="center"><tr>
-  <td align="center" width="100"><img src="https://cdn.simpleicons.org/openai/10A37F" width="48" height="48"/><br/><sub><b>ChatGPT</b></sub></td>
+<td align="center" width="100"><img src="https://api.iconify.design/simple-icons:openai.svg?color=%2310A37F" width="48" height="48"/><br/><sub><b>ChatGPT</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48"/><br/><sub><b>Claude</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48"/><br/><sub><b>Gemini</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/perplexity/1FB8CD" width="48" height="48"/><br/><sub><b>Perplexity</b></sub></td>
