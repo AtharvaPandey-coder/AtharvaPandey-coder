@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:00d4ff,100:302b63&height=3" width="80%"/>
 </p>
- see this only okay
+
 <!-- ===== ABOUT ME ===== -->
 <h2 align="center">🙋 About Me</h2>
 
