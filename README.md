@@ -1,43 +1,25 @@
-
-<!-- ===================== HEADER BANNER ===================== -->
+<!-- ===== HEADER BANNER ===== -->
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,40:172554,75:164E63,100:0891B2&height=250&section=header&text=Atharva%20Pandey&fontSize=58&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descSize=19&descAlignY=62"
-    width="100%"
-    alt="Atharva Pandey"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=280&section=header&text=Atharva%20Pandey&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=60" width="100%" alt="header banner"/>
 </div>
 
-<!-- ===================== ANIMATED TAGLINE ===================== -->
+<!-- ===== TYPING TAGLINE ===== -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&height=45&lines=CS+Undergraduate+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships"
-    alt="Animated introduction"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=00D4FF&center=true&vCenter=true&width=900&height=45&lines=CS+Undergrad+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships" alt="Typing SVG"/>
 </p>
 
-<!-- ===================== CONTACT BADGES ===================== -->
+<!-- ===== CONTACT BADGES ===== -->
 <p align="center">
-  <a href="mailto:atharvapandey607@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-172554?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/>
-  </a>
-  <a href="https://github.com/AtharvaPandey-coder">
-    <img src="https://img.shields.io/badge/GitHub-Profile-172554?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Open%20To-Internships-164E63?style=for-the-badge&logo=target&logoColor=FFFFFF" alt="Internships"/>
-  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=VISITORS&color=164E63&style=for-the-badge" alt="Profile views"/>
+  <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Status-Actively%20Applying-00D4FF?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=1E90FF&style=for-the-badge"/>
 </p>
 
-<!-- ===================== DIVIDER ===================== -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:38BDF8,100:0B1020&height=2"
-    width="75%"
-    alt="Divider"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:00d4ff,100:302b63&height=3" width="80%"/>
 </p>
-
-
+ see this only okay
 <!-- ===== ABOUT ME ===== -->
 <h2 align="center">🙋 About Me</h2>
 
