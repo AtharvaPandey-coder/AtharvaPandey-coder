@@ -1,46 +1,42 @@
 
-<!-- ===================== PROFILE HEADER ===================== -->
+<!-- ===================== HEADER BANNER ===================== -->
 <div align="center">
-
   <img
-    src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0B1020,50:172554,100:164E63&text=Atharva%20Pandey&fontSize=58&fontColor=E2F3FF&fontAlignY=42&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descSize=17&descAlignY=64&stroke=38BDF8&strokeWidth=1&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,40:172554,75:164E63,100:0891B2&height=250&section=header&text=Atharva%20Pandey&fontSize=58&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descSize=19&descAlignY=62"
     width="100%"
     alt="Atharva Pandey"
   />
-
 </div>
 
-<!-- ===================== INTRODUCTION ===================== -->
+<!-- ===================== ANIMATED TAGLINE ===================== -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1100&color=7DD3FC&center=true&vCenter=true&width=850&height=40&lines=CS+Undergraduate+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships"
-    alt="Introduction"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&height=45&lines=CS+Undergraduate+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships"
+    alt="Animated introduction"
   />
 </p>
 
-<!-- ===================== CONNECT ===================== -->
+<!-- ===================== CONTACT BADGES ===================== -->
 <p align="center">
   <a href="mailto:atharvapandey607@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-1E293B?style=flat-square&logo=gmail&logoColor=7DD3FC" />
+    <img src="https://img.shields.io/badge/Email-Contact-172554?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/>
   </a>
-  &nbsp;
   <a href="https://github.com/AtharvaPandey-coder">
-    <img src="https://img.shields.io/badge/GitHub-Profile-1E293B?style=flat-square&logo=github&logoColor=7DD3FC" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-172554?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
   </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Open%20To-Internships-1E293B?style=flat-square&logo=target&logoColor=7DD3FC" />
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=VISITORS&color=164E63&style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20To-Internships-164E63?style=for-the-badge&logo=target&logoColor=FFFFFF" alt="Internships"/>
+  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=VISITORS&color=164E63&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<!-- ===================== FOOTER ACCENT ===================== -->
-<div align="center">
+<!-- ===================== DIVIDER ===================== -->
+<p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:38BDF8,100:0B1020&height=2&section=footer"
-    width="65%"
-    alt=""
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:38BDF8,100:0B1020&height=2"
+    width="75%"
+    alt="Divider"
   />
-</div>
+</p>
+
 
 <!-- ===== ABOUT ME ===== -->
 <h2 align="center">🙋 About Me</h2>
