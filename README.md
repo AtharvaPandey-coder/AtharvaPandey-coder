@@ -12,14 +12,14 @@
 
 ### 🙋 About Me
 
-I'm a third-year B.Tech Computer Science undergraduate, building toward a **Data Science / ML internship**. I work across classical ML, deep learning, NLP, and generative AI — with a portfolio-driven approach to learning.
+I'm a third-year B.Tech Computer Science undergraduate focused on building a career in **Data Science, Machine Learning, and AI**. I enjoy developing practical, portfolio-driven projects across classical ML, deep learning, NLP, and Generative AI.
 
-- 🔭 Currently building: Agentic AI and MCP-powered applications
-- 📊 Portfolio spans fraud detection, time-series forecasting, NLP classifiers, and multi-agent GenAI systems
-- 🧠 Comfortable with: XGBoost, LSTM, BiLSTM, SHAP, VADER, FAISS, LangChain, Gemini API, Groq
-- 💼 Open to **DS/ML/AI internships** — actively applying
+- 🔭 Currently exploring: Agentic AI, LangGraph, MCP, and Advanced RAG architectures.
+- 🤖 Working with: LangChain, LangGraph, LangSmith, MCP, FAISS, and LLM-powered applications.
+- 📊 ML/DL experience: XGBoost, LSTM, BiLSTM, NLP, SHAP, and model evaluation.
+- 🛠️ Building: AI agents, multi-agent systems, and MCP-powered applications.
+- 💼 Open to **Data Science / ML / AI internships** — actively applying.
 
----
 ### 🎯 Current Focus
 
 - 🤖 Building RAG and Agentic AI applications
