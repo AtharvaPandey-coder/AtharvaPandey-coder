@@ -1,43 +1,58 @@
 <!-- ===== HEADER BANNER ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=230&section=header&text=Atharva%20Pandey&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=60" width="100%" alt="header banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00d4ff&height=280&section=header&text=Atharva%20Pandey&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=64" width="100%" alt="header banner"/>
 </div>
 
 <!-- ===== TYPING TAGLINE ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&lines=CS+Undergrad+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1200&color=00D4FF&center=true&vCenter=true&width=900&height=45&lines=CS+Undergrad+%7C+Data+Science+%2F+ML+%2F+AI;Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;Deep+Learning+%7C+NLP+%7C+Generative+AI;Open+to+DS+%2F+ML+%2F+AI+Internships" alt="Typing SVG"/>
 </p>
 
 <!-- ===== CONTACT BADGES ===== -->
 <p align="center">
   <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open%20to-Internships-00D4FF?style=for-the-badge&logo=target&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Status-Actively%20Applying-00D4FF?style=for-the-badge&labelColor=0d1117"/>
   <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=1E90FF&style=for-the-badge"/>
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:00d4ff,100:302b63&height=3" width="80%"/>
+</p>
 
 <!-- ===== ABOUT ME ===== -->
 <h2 align="center">🙋 About Me</h2>
 
-I'm a third-year B.Tech Computer Science undergraduate focused on building a career in **Data Science, Machine Learning, and AI**. I enjoy developing practical, portfolio-driven projects across classical ML, deep learning, NLP, and Generative AI.
+```python
+class AtharvaPandey:
+    def __init__(self):
+        self.role         = "CS Undergrad | Data Science · ML · AI"
+        self.degree       = "B.Tech Computer Science (3rd Year)"
+        self.exploring    = ["Agentic AI", "LangGraph", "MCP", "Advanced RAG"]
+        self.working_with = ["LangChain", "LangGraph", "LangSmith", "MCP", "FAISS"]
+        self.ml_dl        = ["XGBoost", "LSTM", "BiLSTM", "NLP", "SHAP"]
+        self.building     = ["AI Agents", "Multi-Agent Systems", "MCP Apps"]
+        self.approach     = "Practical, portfolio-driven projects"
+        self.status       = "Open to DS / ML / AI internships 🚀"
 
-- 🔭 Currently exploring: Agentic AI, LangGraph, MCP, and Advanced RAG architectures.
-- 🤖 Working with: LangChain, LangGraph, LangSmith, MCP, FAISS, and LLM-powered applications.
-- 📊 ML/DL experience: XGBoost, LSTM, BiLSTM, NLP, SHAP, and model evaluation.
-- 🛠️ Building: AI agents, multi-agent systems, and MCP-powered applications.
-- 💼 Open to **Data Science / ML / AI internships** — actively applying.
+me = AtharvaPandey()
+```
 
 <!-- ===== CURRENT FOCUS ===== -->
 <h2 align="center">🎯 Current Focus</h2>
 
-- 🤖 Building RAG and Agentic AI applications
-- 🧠 Strengthening ML/DL/NLP project depth and deployment
-- 💼 Preparing for Data Science / ML / AI internship opportunities
-- 🚀 Turning practical projects into production-oriented applications
+<table align="center">
+  <tr>
+    <td align="center" width="220"><h3>🤖</h3><b>RAG & Agentic AI</b><br/><sub>Building real applications</sub></td>
+    <td align="center" width="220"><h3>🧠</h3><b>ML / DL / NLP</b><br/><sub>Project depth & deployment</sub></td>
+    <td align="center" width="220"><h3>💼</h3><b>Internships</b><br/><sub>Preparing for DS / ML / AI roles</sub></td>
+    <td align="center" width="220"><h3>🚀</h3><b>Production Mindset</b><br/><sub>Turning projects into real apps</sub></td>
+  </tr>
+</table>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:00d4ff,100:302b63&height=3" width="80%"/>
+</p>
 
 <!-- ===== TECHNICAL SKILLS ===== -->
 <h2 align="center">🛠️ Technical Skills</h2>
