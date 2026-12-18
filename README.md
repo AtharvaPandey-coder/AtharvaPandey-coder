@@ -1,6 +1,6 @@
 <!-- ===== HEADER BANNER ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:00d4ff&height=280&section=header&text=Atharva%20Pandey&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=64" width="100%" alt="header banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=280&section=header&text=Atharva%20Pandey&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=60" width="100%" alt="header banner"/>
 </div>
 
 <!-- ===== TYPING TAGLINE ===== -->
