@@ -110,17 +110,13 @@ me = AtharvaPandey()
 <!-- ===== AI & LLM PLATFORMS ===== -->
 <h2 align="center">🤖 AI & LLM Platforms</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:00d4ff,100:302b63&height=3" width="80%"/>
-</p>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=128" width="48" height="48"/><br/><sub><b>ChatGPT</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48"/><br/><sub><b>Claude</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48"/><br/><sub><b>Gemini</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/perplexity/1FB8CD" width="48" height="48"/><br/><sub><b>Perplexity</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/x/8B949E" width="48" height="48"/><br/><sub><b>Grok</b></sub></td>
+</tr></table>
 
 <!-- ===== WHAT I BUILD ===== -->
 <h2 align="center">🧩 What I Build</h2>
