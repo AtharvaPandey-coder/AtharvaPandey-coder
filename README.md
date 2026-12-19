@@ -3,16 +3,16 @@
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0f0c29,50:302b63,100:00d4ff&height=240&section=header&text=Atharva%20Pandey&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descSize=20&descAlignY=64&descColor=c9d1d9" width="100%" alt="header banner"/>
 </div>
 
-<!-- ===== TYPING TAGLINE ===== -->
+<!-- ===== TERMINAL TAGLINE ===== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=900&height=40&lines=%E2%96%B8+CS+Undergrad+%7C+Data+Science+%2F+ML+%2F+AI;%E2%96%B8+Building+RAG+%26+Agentic+AI+Systems+with+LangGraph;%E2%96%B8+Deep+Learning+%7C+NLP+%7C+Generative+AI;%E2%96%B8+Open+to+DS+%2F+ML+%2F+AI+Internships" alt="Typing SVG"/>
+  <img src="./terminal-tagline.svg" width="820" alt="Terminal tagline"/>
 </p>
 
 <!-- ===== CONTACT BADGES ===== -->
 <p align="center">
   <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=00d4ff"/></a>
   <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=00d4ff"/></a>
-  <img src="https://img.shields.io/badge/Status-Actively%20Applying-161b22?style=for-the-badge&labelColor=00d4ff&labelColor=161b22&color=00d4ff"/>
+  <img src="https://img.shields.io/badge/Status-Actively%20Applying-00d4ff?style=for-the-badge&labelColor=161b22"/>
   <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=00d4ff&labelColor=161b22&style=for-the-badge"/>
 </p>
 
@@ -210,15 +210,13 @@ me = AtharvaPandey()
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-AI_ML_Internships-7aa2f7?style=for-the-badge&labelColor=1a1b27">
-  <img src="https://img.shields.io/badge/Focus-ML_DL_NLP_GenAI-7aa2f7?style=for-the-badge&labelColor=1a1b27">
+  <img src="https://streak-stats.demolab.com/?user=AtharvaPandey-coder&theme=tokyonight&hide_border=true" height="165"/>
 </p>
-
-<!-- ===== FOOTER ===== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=120&section=footer" width="100%" alt="footer"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AtharvaPandey-coder&theme=tokyonight&hide_border=true" height="165">
+  <img src="https://img.shields.io/badge/Open_to-AI_ML_Internships-7aa2f7?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/Focus-ML_DL_NLP_GenAI-7aa2f7?style=for-the-badge&labelColor=1a1b27"/>
 </p>
 
-
+<!-- ===== FOOTER (always last) ===== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=120&section=footer" width="100%" alt="footer"/>
