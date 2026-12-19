@@ -10,14 +10,17 @@
 
 <!-- ===== CONTACT BADGES ===== -->
 <p align="center">
-  <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=00d4ff"/></a>
-  <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=00d4ff"/></a>
-  <img src="https://img.shields.io/badge/Status-Actively%20Applying-00d4ff?style=for-the-badge&labelColor=161b22"/>
-  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=00d4ff&labelColor=161b22&style=for-the-badge"/>
+  <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00d4ff?style=for-the-badge&logo=gmail&logoColor=00d4ff&labelColor=0d1117"/></a>
+  <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-AtharvaPandey--coder-7aa2f7?style=for-the-badge&logo=github&logoColor=7aa2f7&labelColor=0d1117"/></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:00d4ff,100:0f0c29&height=2" width="50%"/>
+  <img src="https://img.shields.io/badge/Status-Actively%20Applying-3fb950?style=for-the-badge&logo=statuspage&logoColor=3fb950&labelColor=0d1117"/>
+  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=00d4ff&labelColor=0d1117&style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f0c29,50:00d4ff,100:0f0c29&height=6" width="40%"/>
 </p>
 
 <!-- ===== ABOUT ME ===== -->
