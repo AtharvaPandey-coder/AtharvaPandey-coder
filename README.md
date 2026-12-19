@@ -221,7 +221,4 @@ me = AtharvaPandey()
   <img src="https://streak-stats.demolab.com/?user=AtharvaPandey-coder&theme=tokyonight&hide_border=true" height="165">
 </p>
 
-<!-- ===== FOOTER WAVE ===== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=100&section=footer" width="100%" alt="footer"/>
-</div>
+
