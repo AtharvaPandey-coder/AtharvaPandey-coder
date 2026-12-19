@@ -8,19 +8,19 @@
   <img src="./terminal-tagline.svg" width="820" alt="Terminal tagline"/>
 </p>
 
-<!-- ===== CONTACT BADGES ===== -->
+<!-- ===== CONTACT CARD ===== -->
 <p align="center">
-  <a href="mailto:atharvapandey607@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00d4ff?style=for-the-badge&logo=gmail&logoColor=00d4ff&labelColor=0d1117"/></a>
-  <a href="https://github.com/AtharvaPandey-coder"><img src="https://img.shields.io/badge/GitHub-AtharvaPandey--coder-7aa2f7?style=for-the-badge&logo=github&logoColor=7aa2f7&labelColor=0d1117"/></a>
+  <a href="mailto:atharvapandey607@gmail.com">
+    <img src="./contact-card.svg" width="820" alt="Let's connect: atharvapandey607@gmail.com | github.com/AtharvaPandey-coder | Actively Applying"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Actively%20Applying-3fb950?style=for-the-badge&logo=statuspage&logoColor=3fb950&labelColor=0d1117"/>
-  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=00d4ff&labelColor=0d1117&style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f0c29,50:00d4ff,100:0f0c29&height=6" width="40%"/>
+  <a href="mailto:atharvapandey607@gmail.com"><b>📧 Email</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/AtharvaPandey-coder"><b>🐙 GitHub</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=AtharvaPandey-coder&label=Profile%20Views&color=00d4ff&labelColor=0d1117&style=flat-square" alt="Profile views"/>
 </p>
 
 <!-- ===== ABOUT ME ===== -->
