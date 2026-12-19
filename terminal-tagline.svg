@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" font-family="'Fira Code','JetBrains Mono',Consolas,monospace">
+  <defs>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#302b63"/>
+      <stop offset="0.5" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#302b63"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="190" y="58" width="0" height="26"><animate attributeName="width" from="0" to="640" begin="0.6s" dur="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="190" y="88" width="0" height="26"><animate attributeName="width" from="0" to="640" begin="2.2s" dur="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="190" y="118" width="0" height="26"><animate attributeName="width" from="0" to="640" begin="3.8s" dur="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="190" y="148" width="0" height="26"><animate attributeName="width" from="0" to="640" begin="5.4s" dur="1.2s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <!-- Window -->
+  <rect x="2" y="2" width="816" height="196" rx="14" fill="#0d1117" stroke="url(#border)" stroke-width="2"/>
+  <path d="M2 16 a14 14 0 0 1 14 -14 h788 a14 14 0 0 1 14 14 v22 h-816 z" fill="#161b22"/>
+  <circle cx="26" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="20" r="6" fill="#27c93f"/>
+  <text x="410" y="25" fill="#8b949e" font-size="12" text-anchor="middle">atharva@portfolio: ~</text>
+
+  <!-- Row 1 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.1s" fill="freeze"/>
+    <text x="24" y="78" font-size="15" fill="#00d4ff">❯ whoami</text></g>
+  <g clip-path="url(#c1)"><text x="190" y="78" font-size="15" fill="#c9d1d9">CS Undergrad | Data Science / ML / AI</text></g>
+
+  <!-- Row 2 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.1s" dur="0.1s" fill="freeze"/>
+    <text x="24" y="108" font-size="15" fill="#00d4ff">❯ building</text></g>
+  <g clip-path="url(#c2)"><text x="190" y="108" font-size="15" fill="#c9d1d9">RAG &amp; Agentic AI Systems with LangGraph</text></g>
+
+  <!-- Row 3 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="3.7s" dur="0.1s" fill="freeze"/>
+    <text x="24" y="138" font-size="15" fill="#00d4ff">❯ skills</text></g>
+  <g clip-path="url(#c3)"><text x="190" y="138" font-size="15" fill="#c9d1d9">Deep Learning | NLP | Generative AI</text></g>
+
+  <!-- Row 4 -->
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.3s" dur="0.1s" fill="freeze"/>
+    <text x="24" y="168" font-size="15" fill="#00d4ff">❯ status</text>
+    <circle cx="172" cy="163" r="4" fill="#3fb950"/></g>
+  <g clip-path="url(#c4)"><text x="190" y="168" font-size="15" fill="#3fb950">Open to DS / ML / AI Internships</text></g>
+
+  <!-- Blinking cursor -->
+  <rect x="470" y="154" width="9" height="18" fill="#00d4ff" opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.5;0.51;1" dur="1s" begin="6.7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
