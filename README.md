@@ -57,46 +57,54 @@ me = AtharvaPandey()
 <!-- ===== TECHNICAL SKILLS ===== -->
 <h2 align="center">🛠️ Technical Skills</h2>
 
-<h4 align="center">💻 Languages</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0d1117"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,30&height=2" width="60%"/>
 </p>
+
+<h4 align="center">💻 Languages</h4>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48"/><br/><sub><b>Python</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48"/><br/><sub><b>MySQL</b></sub></td>
+</tr></table>
 
 <h4 align="center">🧠 ML / DL / NLP</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black&labelColor=0d1117"/>
-</p>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="48" height="48"/><br/><sub><b>Scikit-learn</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="48" height="48"/><br/><sub><b>TensorFlow</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="48" height="48"/><br/><sub><b>PyTorch</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48"/><br/><sub><b>HuggingFace</b></sub></td>
+</tr></table>
 
 <h4 align="center">🤖 Generative AI / Agentic AI</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/MCP-6B5CE7?style=for-the-badge&logo=modelcontextprotocol&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white&labelColor=0d1117"/>
-</p>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48"/><br/><sub><b>LangChain</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/langgraph/1C3C3C" width="48" height="48"/><br/><sub><b>LangGraph</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="48" height="48"/><br/><sub><b>LangSmith</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/modelcontextprotocol/6B5CE7" width="48" height="48"/><br/><sub><b>MCP</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/meta/0467DF" width="48" height="48"/><br/><sub><b>FAISS</b></sub></td>
+</tr></table>
 
 <h4 align="center">📊 Data & Visualization</h4>
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C9AB5?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117"/>
-</p>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/pandas/B8A9FF" width="48" height="48"/><br/><sub><b>Pandas</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48"/><br/><sub><b>NumPy</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48"/><br/><sub><b>Matplotlib</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="48" height="48"/><br/><sub><b>Seaborn</b></sub></td>
+</tr></table>
 
 <h4 align="center">⚙️ Tools</h4>
+<table align="center"><tr>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" height="48"/><br/><sub><b>Jupyter</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="48" height="48"/><br/><sub><b>Colab</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="48" height="48"/><br/><sub><b>Kaggle</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48"/><br/><sub><b>VS Code</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48"/><br/><sub><b>Streamlit</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/git/F05032" width="48" height="48"/><br/><sub><b>Git</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48"/><br/><sub><b>GitHub</b></sub></td>
+</tr></table>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,30&height=2" width="60%"/>
 </p>
 
 <!-- ===== AI & LLM PLATFORMS ===== -->
