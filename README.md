@@ -43,7 +43,8 @@ class AtharvaPandey:
 
     def how_i_solve(self):
         return "Data → Baseline → Improve → Explain → Deploy"
-
+    def strengths(self):
+        return ["Hands-on learning", "Explainable ML", "Building AI agents"]
       
 
 me = AtharvaPandey()
