@@ -113,7 +113,7 @@ me.say_hi()
 
 <h4 align="center">📊 Data & Visualization</h4>
 <table align="center"><tr>
-  <td align="center" width="100"><img src="https://cdn.simpleicons.org/pandas/B8A9FF" width="48" height="48"/><br/><sub><b>Pandas</b></sub></td>
+    <td align="center" width="100"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/B8A9FF"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/pandas/150458"><img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48"/></picture><br/><sub><b>Pandas</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/numpy/4DABCF" width="48" height="48"/><br/><sub><b>NumPy</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48"/><br/><sub><b>Matplotlib</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="48" height="48"/><br/><sub><b>Seaborn</b></sub></td>
