@@ -41,6 +41,9 @@ class AtharvaPandey:
     def daily_routine(self):
         return ["📚 Learn", "🛠️ Build", "🐛 Debug", "🚀 Ship", "🔁 Repeat"]
 
+    def how_i_solve(self):
+        return "Data → Baseline → Improve → Explain → Deploy"
+
       
 
 me = AtharvaPandey()
