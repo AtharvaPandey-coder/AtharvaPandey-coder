@@ -96,7 +96,7 @@ me.say_hi()
 
 <h4 align="center">🧠 ML / DL / NLP</h4>
 <table align="center"><tr>
-  <td align="center" width="100"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="48" height="48"/><br/><sub><b>Scikit-learn</b></sub></td>
+    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48"/><br/><sub><b>Scikit-learn</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="48" height="48"/><br/><sub><b>TensorFlow</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="48" height="48"/><br/><sub><b>PyTorch</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="48" height="48"/><br/><sub><b>HuggingFace</b></sub></td>
