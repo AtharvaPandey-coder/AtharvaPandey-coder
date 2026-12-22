@@ -38,6 +38,11 @@ class AtharvaPandey:
         self.approach     = "Practical, portfolio-driven projects"
         self.status       = "Open to DS / ML / AI internships 🚀"
 
+    def daily_routine(self):
+        return ["📚 Learn", "🛠️ Build", "🐛 Debug", "🚀 Ship", "🔁 Repeat"]
+
+      
+
 me = AtharvaPandey()
 ```
 
