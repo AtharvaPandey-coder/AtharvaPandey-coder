@@ -127,8 +127,7 @@ me.say_hi()
   <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48"/><br/><sub><b>VS Code</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" height="48"/><br/><sub><b>Streamlit</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/git/F05032" width="48" height="48"/><br/><sub><b>Git</b></sub></td>
-  <td align="center" width="100"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48"/><br/><sub><b>GitHub</b></sub></td>
-</tr></table>
+    <td align="center" width="100"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717"><img src="https://cdn.simpleicons.org/github/181717" width="48" height="48"/></picture><br/><sub><b>GitHub</b></sub></td>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,30&height=2" width="60%"/>
