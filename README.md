@@ -141,7 +141,7 @@ me.say_hi()
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48"/><br/><sub><b>Claude</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" height="48"/><br/><sub><b>Gemini</b></sub></td>
   <td align="center" width="100"><img src="https://cdn.simpleicons.org/perplexity/1FB8CD" width="48" height="48"/><br/><sub><b>Perplexity</b></sub></td>
-  <td align="center" width="100"><img src="https://cdn.simpleicons.org/x/8B949E" width="48" height="48"/><br/><sub><b>Grok</b></sub></td>
+  <td align="center" width="100"><img src="https://cdn.simpleicons.org/x/181717" width="48" height="48"/><br/><sub><b>Grok</b></sub></td>
 </tr></table>
 
 <!-- ===== WHAT I BUILD ===== -->
