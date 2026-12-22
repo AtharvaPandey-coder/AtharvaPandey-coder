@@ -38,16 +38,31 @@ class AtharvaPandey:
         self.approach     = "Practical, portfolio-driven projects"
         self.status       = "Open to DS / ML / AI internships 🚀"
 
-    def daily_routine(self):
-        return ["📚 Learn", "🛠️ Build", "🐛 Debug", "🚀 Ship", "🔁 Repeat"]
+    def daily_loop(self):
+        return "📚 Learn → 🛠️ Build → 🐛 Debug → 🚀 Ship → 🔁 Repeat"
 
     def how_i_solve(self):
         return "Data → Baseline → Improve → Explain → Deploy"
+
     def strengths(self):
         return ["Hands-on learning", "Explainable ML", "Building AI agents"]
-      
+
+    def current_goal(self):
+        return "AI/ML Engineer 🎯"
+
+    def collaborate(self):
+        return "Open to collaborating on AI projects 🤝"
+
+    def say_hi(self):
+        print(f"👋 Hi, I'm Atharva | {self.role}")
+        print(f"🔭 Exploring: {', '.join(self.exploring)}")
+        print(f"⚡ Daily loop: {self.daily_loop()}")
+        print(f"🎯 Goal: {self.current_goal()}")
+        print(f"💬 {self.collaborate()}")
+
 
 me = AtharvaPandey()
+me.say_hi()
 ```
 
 <!-- ===== CURRENT FOCUS ===== -->
