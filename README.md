@@ -244,5 +244,9 @@ me.say_hi()
   <img src="https://img.shields.io/badge/Focus-ML_DL_NLP_GenAI-7aa2f7?style=for-the-badge&labelColor=1a1b27"/>
 </p>
 
+## 📈 My Contribution Graph
+
+[![Atharva's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharvaPandey-coder&theme=react-dark&area=true&hide_border=true)](https://github.com/AtharvaPandey-coder)
+
 <!-- ===== FOOTER (always last) ===== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=120&section=footer" width="100%" alt="footer"/>
