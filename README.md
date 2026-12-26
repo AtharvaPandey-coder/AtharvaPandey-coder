@@ -246,7 +246,7 @@ me.say_hi()
 
 ## 📈 My Contribution Graph
 
-[![Atharva's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharvaPandey-coder&theme=react-dark&area=true&hide_border=true)](https://github.com/AtharvaPandey-coder)
+[![Atharva's contribution graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AtharvaPandey-coder&theme=react-dark&area=true&hide_border=true)](https://github.com/AtharvaPandey-coder)
 
 <!-- ===== FOOTER (always last) ===== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=120&section=footer" width="100%" alt="footer"/>
